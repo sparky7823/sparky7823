@@ -7,7 +7,7 @@ Information Systems student building practical, user-centered software. My proje
 ### Solo builds
 
 - **[Cause & Defect](https://github.com/sparky7823/cause-and-defect)** — A mini-hackathon project: an interactive cloud reliability learning lab. Built independently as an AI-assisted vibe-coding exercise. [Live demo](https://sparky7823.github.io/cause-and-defect/)
-- **[Astra | Assignment Tracker](https://github.com/sparky7823/Astra-Assignment-Tracker)** — A student assignment-tracker prototype. I shaped the workflow and visual direction, then iterated on the app with AI-assisted coding.
+- **[Astra | Assignment Tracker](https://github.com/sparky7823/Astra-Assignment-Tracker)** — A student assignment-tracker prototype. I shaped the workflow and visual direction, then iterated on the app with AI-assisted coding. [Live demo](https://sparky7823.github.io/Astra-Assignment-Tracker/)
 
 ### Team projects
 
