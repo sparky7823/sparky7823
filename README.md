@@ -17,7 +17,7 @@ Information Systems student building practical, user-centered software. My proje
 ## More projects
 
 - [Vanilla JavaScript mini apps](https://github.com/sparky7823/Vanilla-JS-Mini-Apps) — [Live demos](https://sparky7823.github.io/Vanilla-JS-Mini-Apps/)
-- [Recursive Maze Generator & DFS Solver](https://github.com/sparky7823/DFS-Maze-Solver)
+- [Python Recursive Maze Generator & DFS Solver](https://github.com/sparky7823/DFS-Maze-Solver)
 - [Python ETL Image Pipeline](https://github.com/sparky7823/Python-ETL-Image-Pipeline)
 - [Python Productivity CLI](https://github.com/sparky7823/Python-Productivity-CLI)
 
