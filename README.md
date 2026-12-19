@@ -24,3 +24,8 @@ Information Systems student building practical applications and interactive syst
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/sabrina-barlow/) · [GitHub](https://github.com/sparky7823)
+
+
+## Case study
+
+- [Solomon Rise & Care (SR&C): project details, my contributions, and demo status](https://github.com/sparky7823/sparky7823/blob/main/projects/intex-src.md)
