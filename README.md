@@ -2,6 +2,8 @@
 
 Information Systems student building practical applications and interactive system demos, with interests in AI, cybersecurity, and software development. I write, understand, and refine code, and can explain how its components work together. My visual-design background helps make technical tools clear and usable.
 
+[LinkedIn](https://www.linkedin.com/in/sabrina-barlow/)
+
 ## Featured projects
 
 ### Solo builds
@@ -20,7 +22,3 @@ Information Systems student building practical applications and interactive syst
 - [Python Recursive Maze Generator & DFS Solver](https://github.com/sparky7823/DFS-Maze-Solver)
 - [Python ETL Image Pipeline](https://github.com/sparky7823/Python-ETL-Image-Pipeline)
 - [Python Productivity CLI](https://github.com/sparky7823/Python-Productivity-CLI)
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/sabrina-barlow/) · [GitHub](https://github.com/sparky7823)
